@@ -26,7 +26,7 @@ namespace ERP.Infrastructure.Identity.Seeds
                 var user = await userManager.FindByEmailAsync(defaultUser.Email);
                 if (user == null)
                 {
-                    await userManager.CreateAsync(defaultUser, "usuario1234");
+                    await userManager.CreateAsync(defaultUser, "Usuar!o1.2.3.4");
                     await userManager.AddToRoleAsync(defaultUser, Roles.Basic.ToString());
                 }
             }
