@@ -1,0 +1,714 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="Access Denied" xml:space="preserve">
+    <value>Acceso denegado</value>
+  </data>
+  <data name="Account created for email {0}" xml:space="preserve">
+    <value>Cuenta creada para el email {0}</value>
+  </data>
+  <data name="Account Not Active" xml:space="preserve">
+    <value>Cuenta no activa</value>
+  </data>
+  <data name="Account Settings" xml:space="preserve">
+    <value>Configuraciones de la cuenta</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>Acción</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+  <data name="Activate" xml:space="preserve">
+    <value>Activar</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Administración Sistema</value>
+  </data>
+  <data name="Admin Area" xml:space="preserve">
+    <value>Administración de area</value>
+  </data>
+  <data name="Admin Settings" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="Affected Columns" xml:space="preserve">
+    <value>Columnas afectadas</value>
+  </data>
+  <data name="Already have an account? Login!" xml:space="preserve">
+    <value>¿Ya tienes una cuenta? ¡Acceso!</value>
+  </data>
+  <data name="Are you sure to delete this record?" xml:space="preserve">
+    <value>¿Esta seguro que desea eliminar el registro?</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>Auditoria</value>
+  </data>
+  <data name="Barcode" xml:space="preserve">
+    <value>Codigo barra</value>
+  </data>
+  <data name="Brand" xml:space="preserve">
+    <value>Marca</value>
+  </data>
+  <data name="Brand with ID {0} Created." xml:space="preserve">
+    <value>Marca con id {0} creada.</value>
+  </data>
+  <data name="Brand with ID {0} Deleted." xml:space="preserve">
+    <value>Marca con id {0} eliminada.</value>
+  </data>
+  <data name="Brand with ID {0} Updated." xml:space="preserve">
+    <value>Marca con id {0} actualizada.</value>
+  </data>
+  <data name="Brands" xml:space="preserve">
+    <value>Marcas</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Catalog" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="Change email" xml:space="preserve">
+    <value>Cambiar correo</value>
+  </data>
+  <data name="Change password" xml:space="preserve">
+    <value>Cambiar la contraseña</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Cambiar la contraseña</value>
+  </data>
+  <data name="Choose file" xml:space="preserve">
+    <value>Seleccione archivo</value>
+  </data>
+  <data name="Choose Image" xml:space="preserve">
+    <value>Elegir imagen</value>
+  </data>
+  <data name="click here to log in" xml:space="preserve">
+    <value>haga clic aquí para ingresar</value>
+  </data>
+  <data name="Click here to Logout" xml:space="preserve">
+    <value>Click aqui para salir</value>
+  </data>
+  <data name="Confirm Email" xml:space="preserve">
+    <value>Confirmar Email</value>
+  </data>
+  <data name="Confirm email change" xml:space="preserve">
+    <value>Confirmar cambio de correo electrónico</value>
+  </data>
+  <data name="Confirm new password" xml:space="preserve">
+    <value>Confirmar clave nueva</value>
+  </data>
+  <data name="Confirm your email" xml:space="preserve">
+    <value>Confirme su correo electronico</value>
+  </data>
+  <data name="Confirmation link to change email sent. Please check your email." xml:space="preserve">
+    <value>Enlace de confirmación para cambiar el correo electrónico enviado. Por favor revise su correo electrónico.</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirmar Contraseña</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Alta</value>
+  </data>
+  <data name="Create an Account!" xml:space="preserve">
+    <value>Crear una cuenta</value>
+  </data>
+  <data name="Create Brand" xml:space="preserve">
+    <value>Nueva Marca</value>
+  </data>
+  <data name="Create Product" xml:space="preserve">
+    <value>Nuevo Producto</value>
+  </data>
+  <data name="Create User" xml:space="preserve">
+    <value>Crear usuario</value>
+  </data>
+  <data name="Current password" xml:space="preserve">
+    <value>Clave actual</value>
+  </data>
+  <data name="Dark Mode" xml:space="preserve">
+    <value>Modo oscuro</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Fecha</value>
+  </data>
+  <data name="Deactivate" xml:space="preserve">
+    <value>Desactivar</value>
+  </data>
+  <data name="Deactivated" xml:space="preserve">
+    <value>Desactivado</value>
+  </data>
+  <data name="Default Credentials" xml:space="preserve">
+    <value>Credenciales predeterminadas</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="DeletePersonalData" xml:space="preserve">
+    <value>Eliminar datos personales</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="DownloadPersonalData" xml:space="preserve">
+    <value>Descargar datos personales</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Edit Brand" xml:space="preserve">
+    <value>Editar Marca</value>
+  </data>
+  <data name="Edit Product" xml:space="preserve">
+    <value>Editar Producto</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Correo electronico</value>
+  </data>
+  <data name="Email / Username Not Found" xml:space="preserve">
+    <value>Email / Username no encontrado</value>
+  </data>
+  <data name="Email Address" xml:space="preserve">
+    <value>Dirección Email</value>
+  </data>
+  <data name="Email Confirmed" xml:space="preserve">
+    <value>Email confirmado</value>
+  </data>
+  <data name="Email Not Confirmed" xml:space="preserve">
+    <value>Email no confirmado</value>
+  </data>
+  <data name="Enter your email." xml:space="preserve">
+    <value>Introduce tu correo electrónico.</value>
+  </data>
+  <data name="External logins" xml:space="preserve">
+    <value>Inicios de sesión externos</value>
+  </data>
+  <data name="ExternalLogins" xml:space="preserve">
+    <value>Inicios de sesión externos</value>
+  </data>
+  <data name="Factory" xml:space="preserve">
+    <value>SimpleMak</value>
+  </data>
+  <data name="First Name" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Forgot password confirmation" xml:space="preserve">
+    <value>Confirmación de contraseña olvidada</value>
+  </data>
+  <data name="Forgot Password?" xml:space="preserve">
+    <value>¿Olvidaste la clave?</value>
+  </data>
+  <data name="Forgot your password?" xml:space="preserve">
+    <value>¿Olvidaste tu contraseña?</value>
+  </data>
+  <data name="Go Back" xml:space="preserve">
+    <value>Regresar</value>
+  </data>
+  <data name="Hello" xml:space="preserve">
+    <value>Hola</value>
+  </data>
+  <data name="Incorrect password." xml:space="preserve">
+    <value>Contraseña incorrecta</value>
+  </data>
+  <data name="Invalid login attempt" xml:space="preserve">
+    <value>Intento de inicio de sesión no válido</value>
+  </data>
+  <data name="Key" xml:space="preserve">
+    <value>Clave</value>
+  </data>
+  <data name="LanguageDataTable" xml:space="preserve">
+    <value>espanol</value>
+  </data>
+  <data name="Last Name" xml:space="preserve">
+    <value>Apellido</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Apellido</value>
+  </data>
+  <data name="Local" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="Locked out" xml:space="preserve">
+    <value>Bloqueado</value>
+  </data>
+  <data name="Log in" xml:space="preserve">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="Log out" xml:space="preserve">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Inicio</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Manage Account Settings" xml:space="preserve">
+    <value>Administrar la configuración de la cuenta</value>
+  </data>
+  <data name="Manage Brands here" xml:space="preserve">
+    <value>Aquí puede administrar las marcas</value>
+  </data>
+  <data name="Manage Email" xml:space="preserve">
+    <value>Administración de correo</value>
+  </data>
+  <data name="Manage Permissions" xml:space="preserve">
+    <value>Administrar permisos</value>
+  </data>
+  <data name="Manage Products here" xml:space="preserve">
+    <value>Aquí puede administrar los productos</value>
+  </data>
+  <data name="Manage Roles" xml:space="preserve">
+    <value>Administrar roles</value>
+  </data>
+  <data name="Manage Roles here" xml:space="preserve">
+    <value>Aquí puede administrar los roles</value>
+  </data>
+  <data name="Manage Users here" xml:space="preserve">
+    <value>Aquí puede administrar los usuarios</value>
+  </data>
+  <data name="Manage {0} Role Permissions" xml:space="preserve">
+    <value>Administrar {0} permisos de rol</value>
+  </data>
+  <data name="Manage {0}'s Roles" xml:space="preserve">
+    <value>Administración de roles para {0}</value>
+  </data>
+  <data name="Master" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Modulo</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Nuevo</value>
+  </data>
+  <data name="New email" xml:space="preserve">
+    <value>Nuevo correo electronico</value>
+  </data>
+  <data name="New password" xml:space="preserve">
+    <value>Clave nueva</value>
+  </data>
+  <data name="New Values" xml:space="preserve">
+    <value>Valor nuevo</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Clave nueva</value>
+  </data>
+  <data name="Not allowed to delete {0} Role." xml:space="preserve">
+    <value>No se permite eliminar el rol {0}.</value>
+  </data>
+  <data name="Old Values" xml:space="preserve">
+    <value>Valor anterior</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>Clave actual</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Passwords must have at least one digit ('0'-'9')." xml:space="preserve">
+    <value>Las contraseñas deben tener al menos un dígito ('0' - '9').</value>
+  </data>
+  <data name="Passwords must have at least one uppercase ('A'-'Z')." xml:space="preserve">
+    <value>Las contraseñas deben tener al menos una mayúscula ('A' - 'Z').</value>
+  </data>
+  <data name="Permission" xml:space="preserve">
+    <value>Permiso</value>
+  </data>
+  <data name="Permissions for {0} Role" xml:space="preserve">
+    <value>Permisos para el rol {0}</value>
+  </data>
+  <data name="Personal data" xml:space="preserve">
+    <value>Datos personales</value>
+  </data>
+  <data name="PersonalData" xml:space="preserve">
+    <value>Datos personales</value>
+  </data>
+  <data name="Phone number" xml:space="preserve">
+    <value>Número telefono</value>
+  </data>
+  <data name="Please check your email ({0}) to confirm your account. Additionally, contact your Administrator to activate your account once you have verified your email address." xml:space="preserve">
+    <value>Compruebe su correo electrónico ({0}) para confirmar su cuenta. Además, comuníquese con su administrador para activar su cuenta una vez que haya verificado su dirección de correo electrónico.</value>
+  </data>
+  <data name="Please check your email to reset your password." xml:space="preserve">
+    <value>Por favor revise su correo electrónico para restablecer su contraseña.</value>
+  </data>
+  <data name="Please confirm your account by &lt;a href='0'&gt;clicking here&lt;/a&gt;." xml:space="preserve">
+    <value>Confirme su cuenta &lt;a href='0'&gt; haciendo clic aquí &lt;/a&gt;.</value>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>Producto</value>
+  </data>
+  <data name="Product with ID {0} Created." xml:space="preserve">
+    <value>Producto con id {0} creado.</value>
+  </data>
+  <data name="Product with ID {0} Deleted." xml:space="preserve">
+    <value>Producto con id {0} eliminado.</value>
+  </data>
+  <data name="Product with ID {0} Update." xml:space="preserve">
+    <value>Producto con id {0} actualizado.</value>
+  </data>
+  <data name="Products" xml:space="preserve">
+    <value>Productos</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Perfil</value>
+  </data>
+  <data name="Profile Picture" xml:space="preserve">
+    <value>Imagen de perfil</value>
+  </data>
+  <data name="Profile Picture of {0}" xml:space="preserve">
+    <value>Imagen del perfil de {0}</value>
+  </data>
+  <data name="Property is required." xml:space="preserve">
+    <value>Campo requerido.</value>
+  </data>
+  <data name="Property must be greater than 0" xml:space="preserve">
+    <value>El valor ingresado debe ser mayor a 0</value>
+  </data>
+  <data name="Property must not exceed 50 characters." xml:space="preserve">
+    <value>El campo  no puede superar los 50 caracteres.</value>
+  </data>
+  <data name="Rate" xml:space="preserve">
+    <value>Precio</value>
+  </data>
+  <data name="Ready to Leave?" xml:space="preserve">
+    <value>¿Listo para salir?</value>
+  </data>
+  <data name="Recovery code verification" xml:space="preserve">
+    <value>Verificación del código de recuperación</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Registrar</value>
+  </data>
+  <data name="Register Account" xml:space="preserve">
+    <value>Registrar Cuenta</value>
+  </data>
+  <data name="Register confirmation" xml:space="preserve">
+    <value>Confirmación de registro</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>Recargar</value>
+  </data>
+  <data name="Remember Me" xml:space="preserve">
+    <value>Recordar</value>
+  </data>
+  <data name="Repeat Password" xml:space="preserve">
+    <value>Repetir clave</value>
+  </data>
+  <data name="Resend" xml:space="preserve">
+    <value>Reenviar</value>
+  </data>
+  <data name="Resend email confirmation" xml:space="preserve">
+    <value>Reenviar confirmación por correo electrónico</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reiniciar</value>
+  </data>
+  <data name="Reset password" xml:space="preserve">
+    <value>Restablecer la contraseña</value>
+  </data>
+  <data name="Reset password confirmation" xml:space="preserve">
+    <value>Restablecer la confirmación de la contraseña</value>
+  </data>
+  <data name="Reset your password." xml:space="preserve">
+    <value>Restablecer su contraseña.</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="Role Created" xml:space="preserve">
+    <value>Rol creado</value>
+  </data>
+  <data name="Role is being Used by another User. Cannot Delete." xml:space="preserve">
+    <value>Otro usuario está utilizando el rol. No se puede eliminar.</value>
+  </data>
+  <data name="Role Updated" xml:space="preserve">
+    <value>Rol actualizado</value>
+  </data>
+  <data name="Role {0} deleted." xml:space="preserve">
+    <value>Rol {0} eliminado.</value>
+  </data>
+  <data name="RoleName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Roles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Select a Category" xml:space="preserve">
+    <value>Seleccione una categoria</value>
+  </data>
+  <data name="Select Logout below if you are ready to end your current session." xml:space="preserve">
+    <value>Seleccione Cerrar sesión a continuación si está listo para finalizar su sesión actual.</value>
+  </data>
+  <data name="Send verification email" xml:space="preserve">
+    <value>Envia un correo electronico de verificación</value>
+  </data>
+  <data name="Set password" xml:space="preserve">
+    <value>Cambiar contraseña</value>
+  </data>
+  <data name="Set your password" xml:space="preserve">
+    <value>Establece tu contraseña</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="Sorry, This Page Can&amp;#39;t Be Accessed" xml:space="preserve">
+    <value>Lo siento, no tiene acceso a esta pagina</value>
+  </data>
+  <data name="Sorry, you do not have access to this resource.&lt;br /&gt;Please go back to the previous page to continue browsing." xml:space="preserve">
+    <value>Lo sentimos, no tiene acceso a este recurso. &lt;br /&gt; Regrese a la página anterior para continuar navegando.</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Enviar</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Impuesto</value>
+  </data>
+  <data name="The new password and confirmation password do not match." xml:space="preserve">
+    <value>La nueva contraseña y la contraseña de confirmación no coinciden.</value>
+  </data>
+  <data name="The page {0} cannot be found" xml:space="preserve">
+    <value>No se puede encontrar la página {0}</value>
+  </data>
+  <data name="The {0} must be at least {2} and at max {1} characters long." xml:space="preserve">
+    <value>El {0} debe tener al menos {2} y un máximo de {1} caracteres.</value>
+  </data>
+  <data name="This account has been locked out, please try again later." xml:space="preserve">
+    <value>Esta cuenta ha sido bloqueada, inténtelo de nuevo más tarde.</value>
+  </data>
+  <data name="Two-factor authentication" xml:space="preserve">
+    <value>Autenticación segundo factor</value>
+  </data>
+  <data name="TwoFactorAuthentication" xml:space="preserve">
+    <value>Autenticación segundo factor</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="Unable to load user with ID '{0}'." xml:space="preserve">
+    <value>No se puede cargar el usuario con el ID "{0}".</value>
+  </data>
+  <data name="Unable to load user with ID '{}'." xml:space="preserve">
+    <value>No se puede cargar el usuario con ID '{}'.</value>
+  </data>
+  <data name="Unexpected error when trying to set phone number." xml:space="preserve">
+    <value>Error inesperado al intentar establecer el número de teléfono.</value>
+  </data>
+  <data name="Unexpected Error. Role not found!" xml:space="preserve">
+    <value>Error inesperado. ¡Rol no encontrado!</value>
+  </data>
+  <data name="Universal" xml:space="preserve">
+    <value>Universal</value>
+  </data>
+  <data name="Update password" xml:space="preserve">
+    <value>Actualizar la contraseña</value>
+  </data>
+  <data name="Updated Claims / Permissions for Role {0}" xml:space="preserve">
+    <value>Reclamos / permisos actualizados para el rol {0}</value>
+  </data>
+  <data name="Updated Roles for User '{0}'" xml:space="preserve">
+    <value>Roles actualizado para el usuario '{0}'</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+  <data name="User account locked out" xml:space="preserve">
+    <value>Cuenta de usuario bloqueada</value>
+  </data>
+  <data name="User changed their password successfully." xml:space="preserve">
+    <value>El usuario cambió su contraseña correctamente.</value>
+  </data>
+  <data name="User logged in {0}" xml:space="preserve">
+    <value>Usuario conectado {0}</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Nombre usuario</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Usuarios</value>
+  </data>
+  <data name="Verification email sent. Please check your email." xml:space="preserve">
+    <value>El mensaje de verificación ha sido enviado. Por favor revise su correo electrónico.</value>
+  </data>
+  <data name="View your Recent 250 Logs here" xml:space="preserve">
+    <value>Vea sus 250 registros recientes aquí</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>Bienvenido</value>
+  </data>
+  <data name="You account is not activated. Please contact your Administrator to activate your account." xml:space="preserve">
+    <value>Tu cuenta no está activada. Comuníquese con su administrador para activar su cuenta.</value>
+  </data>
+  <data name="You do not have a local username/password for this site. Add a local account so you can log in without an external login." xml:space="preserve">
+    <value>No tiene un nombre de usuario / contraseña local para este sitio. Agregue una cuenta local para que pueda iniciar sesión sin un inicio de sesión externo.</value>
+  </data>
+  <data name="You have requested to log in with a recovery code. This login will not be remembered until you provide an authenticator app code at log in or disable 2FA and log in again." xml:space="preserve">
+    <value>Ha solicitado iniciar sesión con un código de recuperación. Este inicio de sesión no se recordará hasta que proporcione un código de aplicación de autenticación al iniciar sesión o deshabilite 2FA e inicie sesión nuevamente.</value>
+  </data>
+  <data name="You have successfully logged out of the application." xml:space="preserve">
+    <value>Ha cerrado la sesión con éxito de la aplicación.</value>
+  </data>
+  <data name="Your email is unchanged." xml:space="preserve">
+    <value>Su correo electrónico no ha cambiado.</value>
+  </data>
+  <data name="Your mail id is confirmed. Additionally, contact your Administrator to activate your account." xml:space="preserve">
+    <value>Su identificación de correo está confirmada. Además, comuníquese con su administrador para activar su cuenta.</value>
+  </data>
+  <data name="Your password has been changed." xml:space="preserve">
+    <value>Tu contraseña ha sido cambiada.</value>
+  </data>
+  <data name="Your password has been reset. Please" xml:space="preserve">
+    <value>Tu contraseña ha sido restablecida. Por favor</value>
+  </data>
+  <data name="Your password has been set." xml:space="preserve">
+    <value>Su contraseña ha sido establecida.</value>
+  </data>
+  <data name="Your profile has been updated" xml:space="preserve">
+    <value>Tu perfil ha sido actualizado</value>
+  </data>
+  <data name="{0} - Roles" xml:space="preserve">
+    <value>{0} - Roles</value>
+  </data>
+  <data name="{0} {1} Profile" xml:space="preserve">
+    <value>Perfil de {0} {1}</value>
+  </data>
+</root>

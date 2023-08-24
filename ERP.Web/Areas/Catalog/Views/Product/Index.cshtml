@@ -1,0 +1,41 @@
+﻿@using Microsoft.AspNetCore.Mvc.Localization
+@inject IHtmlLocalizer<ERP.Language.SharedResource> localizer
+@{
+    ViewData["Title"] = localizer["Products"];
+    ViewData["Caption"] = localizer["Manage Products here"];
+}
+@using ERP.Web.Areas.Catalog.Models
+@model ProductViewModel
+<div class="card">
+    <div class="col-sm-12" style="padding:20px">
+        @if ((AuthorizationService.AuthorizeAsync(User, Permissions.Products.Create)).Result.Succeeded)
+        {
+            <a onclick="jQueryModalGet('/catalog/product/OnGetCreateOrEdit','@localizer["Create Product"]')" class="btn bg-success">
+                <i class="fa fa-plus-square"></i> @localizer["Create"]
+            </a>
+        }
+
+        <a id="reload" class="btn btn-primary text-white">
+            <i class="fa fas fa-bolt"></i>
+            @localizer["Reload"]
+        </a>
+    </div>
+    <div id="viewAll" class="card-body table-responsive">
+    </div>
+</div>
+@section Scripts
+{
+    <script src="~/js/site.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#productTable").DataTable({ "oLanguage": @localizer["LanguageDataTable"] });
+            loadData();
+            $('#reload').on('click', function () {
+                loadData();
+            });
+        });
+        function loadData() {
+            $('#viewAll').load('/catalog/product/LoadAll');
+        }
+    </script>
+}

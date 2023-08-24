@@ -1,0 +1,71 @@
+﻿@using ERP.Web.Areas.Catalog.Models
+@using Microsoft.AspNetCore.Mvc.Localization
+@inject IHtmlLocalizer<ERP.Language.SharedResource> localizer
+@model IEnumerable<ProductViewModel>
+<table id="productTable" class="table table-striped" width="100%" cellspacing="0">
+    <thead>
+        <tr>
+            <th>@localizer["Id"]</th>
+            <th>@localizer["Name"]</th>
+            <th>@localizer["Barcode"]</th>
+            <th>@localizer["Description"]</th>
+            <th>@localizer["Rate"]</th>
+            @if ((AuthorizationService.AuthorizeAsync(User, Permissions.Products.Delete)).Result.Succeeded
+              || (AuthorizationService.AuthorizeAsync(User, Permissions.Products.Edit)).Result.Succeeded)
+            {
+                <th>@localizer["Actions"]</th>
+            }
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach (var product in Model)
+        {
+            <tr>
+                <td>
+                    @product.Id
+                </td>
+                <td>
+                    @product.Name
+                </td>
+                <td>
+                    @product.Barcode
+                </td>
+                <td>
+                    @product.Description
+                </td>
+                <td>
+                    @product.Rate
+                </td>
+                @if ((AuthorizationService.AuthorizeAsync(User, Permissions.Products.Delete)).Result.Succeeded
+                      || (AuthorizationService.AuthorizeAsync(User, Permissions.Products.Edit)).Result.Succeeded)
+                {
+                    <td class="text-right">
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-default dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                @localizer["Action"]
+                            </button>
+                            <div class="dropdown-menu shadow animated--grow-in">
+                                @if ((AuthorizationService.AuthorizeAsync(User, Permissions.Products.Edit)).Result.Succeeded)
+                                {
+                                    <a onclick="jQueryModalGet('/catalog/product/OnGetCreateOrEdit?id=@product.Id','@localizer["Edit Product"]')" class="dropdown-item"><i class="fas fa-pencil-alt"></i>  @localizer["Edit"]</a>
+                                }
+                                @if ((AuthorizationService.AuthorizeAsync(User, Permissions.Products.Delete)).Result.Succeeded)
+                                {
+                                    <form id="form_delete_@product.Id" asp-area="Catalog" asp-controller="Product" method="post" asp-action="OnPostDelete" asp-route-id="@product.Id" onsubmit="return jQueryModalDelete(this, '@localizer["Are you sure to delete this record?"]')">
+                                        <a href="javascript:$('#form_delete_@product.Id').submit();" class="dropdown-item"><i class="fas fa-trash-alt"></i>  @localizer["Delete"]</a>
+                                    </form>
+                                }
+                            </div>
+                        </div>
+                    </td>
+                }
+            </tr>
+        }
+    </tbody>
+</table>
+<script>
+    $(document).ready(function () {
+        $("#productTable").DataTable({ "oLanguage": @localizer["LanguageDataTable"] });
+    });
+</script>
