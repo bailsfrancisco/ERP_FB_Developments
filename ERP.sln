@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.12.35527.113 d17.12
+VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ERP.Web", "ERP.Web\ERP.Web.csproj", "{13F3C442-3D44-40AF-9E0F-99DC35A26F45}"
 EndProject
@@ -27,8 +27,6 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ERP.Shared", "ERP.Infrastructure.Shared\ERP.Shared.csproj", "{7E62A300-1001-4F7D-9E25-C3CE55BFFBBF}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERP.Language", "ERP.Language\ERP.Language.csproj", "{21089AF8-3D31-4DD7-87BE-2295E42D8C63}"
-EndProject
-Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "ERP.ChaindumentariaWeb", "ERP.ChaindumentariaWeb\ERP.ChaindumentariaWeb.esproj", "{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -60,12 +58,6 @@ Global
 		{21089AF8-3D31-4DD7-87BE-2295E42D8C63}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{21089AF8-3D31-4DD7-87BE-2295E42D8C63}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{21089AF8-3D31-4DD7-87BE-2295E42D8C63}.Release|Any CPU.Build.0 = Release|Any CPU
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}.Release|Any CPU.Build.0 = Release|Any CPU
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -80,7 +72,6 @@ Global
 		{2CB63A3A-822A-4B65-BD31-5950BF741D32} = {C7AA309A-117E-4B05-82DD-CFF73A83EC3C}
 		{7E62A300-1001-4F7D-9E25-C3CE55BFFBBF} = {C7AA309A-117E-4B05-82DD-CFF73A83EC3C}
 		{21089AF8-3D31-4DD7-87BE-2295E42D8C63} = {544A568D-F871-4182-9825-CEFB86A3F81F}
-		{4D2C1D2B-D6C9-4B10-84C1-3BE657180052} = {AC43F2DB-E92D-4116-A637-85443C7A270A}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {5B792FBC-B8C2-415D-8EAE-05D242D43842}
