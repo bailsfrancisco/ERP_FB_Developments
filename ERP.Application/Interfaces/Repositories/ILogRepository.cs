@@ -8,6 +8,8 @@ namespace ERP.Application.Interfaces.Repositories
     {
         Task<List<AuditLogResponse>> GetAuditLogsAsync(string userId);
 
+        Task<List<AuditLogResponse>> GetAllAuditLogsAsync(string tableName, string type, string oldValue, string newValue, string affectedColumn);
+
         Task AddLogAsync(string action, string userId);
     }
 }

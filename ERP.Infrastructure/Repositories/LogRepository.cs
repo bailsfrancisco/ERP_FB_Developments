@@ -41,6 +41,13 @@ namespace ERP.Infrastructure.Repositories
             var mappedLogs = _mapper.Map<List<AuditLogResponse>>(logs);
             return mappedLogs;
         }
+        public async Task<List<AuditLogResponse>> GetAllAuditLogsAsync(string tableName, string type, string oldValue, string newValue, string affectedColumn)
+        {
+            var logs = await _context.Set<Audit>().Where(a => a.TableName == tableName && a.Type == type && a.OldValues.Contains(oldValue) && a.NewValues.Contains(newValue) && a.AffectedColumns.Contains(affectedColumn)).OrderByDescending(a => a.Id).ToListAsync();
+            var mappedLogs = _mapper.Map<List<AuditLogResponse>>(logs);
+            return mappedLogs;
+        }
+
     }
 
     public class LogProfile : Profile
