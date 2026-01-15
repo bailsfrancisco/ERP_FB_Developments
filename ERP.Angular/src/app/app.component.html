@@ -1,0 +1,11 @@
+<h2>Prueba de comunicación con WEB API</h2>
+
+@for (weather of weathers; track $index) {
+  <div>
+    <b>Fecha:</b> {{ weather.date | date:'dd/MM/yyyy' }} &nbsp;
+    <b>Temp. (C):</b> {{ weather.temperatureC }} &nbsp;
+    <b>Temp. (F):</b> {{ weather.temperatureF }} &nbsp;
+    <b>Resumen:</b> {{ weather.summary }}
+  </div>
+  <hr />
+}

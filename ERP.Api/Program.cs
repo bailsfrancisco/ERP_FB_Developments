@@ -1,51 +1,34 @@
-using ERP.Infrastructure.Identity.Models;
-using AspNetCoreHero.Extensions.Logging;
-using Microsoft.AspNetCore.Hosting;
-using Microsoft.AspNetCore.Identity;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Logging;
-using System;
-using System.Threading.Tasks;
+var builder = WebApplication.CreateBuilder(args);
 
-namespace ERP.Api
-{
-    public class Program
+// Add services to the container.
+var angularUrl =  builder.Configuration.GetValue<string>("AngularUrl")!.Split(",");
+builder.Services.AddCors(options => {    
+    options.AddDefaultPolicy(policy =>
     {
-        public async static Task Main(string[] args)
-        {
-            var host = CreateHostBuilder(args).Build();
+        policy.WithOrigins(angularUrl).AllowAnyHeader().AllowAnyMethod();
+    });
+});
 
-            using (var scope = host.Services.CreateScope())
-            {
-                var services = scope.ServiceProvider;
-                var loggerFactory = services.GetRequiredService<ILoggerFactory>();
-                var logger = loggerFactory.CreateLogger("app");
-                try
-                {
-                    var userManager = services.GetRequiredService<UserManager<ApplicationUser>>();
-                    var roleManager = services.GetRequiredService<RoleManager<IdentityRole>>();
+builder.Services.AddControllers();
+// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
 
-                    await Infrastructure.Identity.Seeds.DefaultRoles.SeedAsync(userManager, roleManager);
-                    await Infrastructure.Identity.Seeds.DefaultSuperAdminUser.SeedAsync(userManager, roleManager);
-                    await Infrastructure.Identity.Seeds.DefaultBasicUser.SeedAsync(userManager, roleManager);
-                    logger.LogInformation("Fin carga seed default");
-                    logger.LogInformation("Inicio Aplicacion");
-                }
-                catch (Exception ex)
-                {
-                    logger.LogWarning(ex, "Error al enviar Seed a la base de datos");
-                }
-            }
-            host.Run();
-        }
+var app = builder.Build();
 
-        public static IHostBuilder CreateHostBuilder(string[] args) =>
-            Host.CreateDefaultBuilder(args)
-            .UseSerilog()
-                .ConfigureWebHostDefaults(webBuilder =>
-                {
-                    webBuilder.UseStartup<Startup>();
-                });
-    }
+// Configure the HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
 }
+
+app.UseHttpsRedirection();
+
+app.UseCors();
+
+app.UseAuthorization();
+
+app.MapControllers();
+
+app.Run();
