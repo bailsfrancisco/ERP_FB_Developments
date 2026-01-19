@@ -195,4 +195,7 @@
   <data name="Select Logout below if you are ready to end your current session." xml:space="preserve">
     <value>Select Logout below if you are ready to end your current session.</value>
   </data>
+  <data name="FB Developments" xml:space="preserve">
+    <value>FB Developments</value>
+  </data>
 </root>

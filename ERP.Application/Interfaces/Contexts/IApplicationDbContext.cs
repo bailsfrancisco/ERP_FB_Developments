@@ -17,5 +17,6 @@ namespace ERP.Application.Interfaces.Contexts
         Task<int> SaveChangesAsync(CancellationToken cancellationToken);
 
         DbSet<Product> Products { get; set; }
+        DbSet<Brand> Brands { get; set; }
     }
 }

@@ -12,7 +12,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ERP.Application\ERP.Application.csproj" />
-    <ProjectReference Include="..\ERP.Infrastructure.Shared\ERP.Shared.csproj" />
     <ProjectReference Include="..\ERP.Infrastructure\ERP.Infrastructure.csproj" />
     <ProjectReference Include="..\ERP.Language\ERP.Language.csproj" />
   </ItemGroup>

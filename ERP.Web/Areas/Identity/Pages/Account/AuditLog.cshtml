@@ -25,12 +25,6 @@
                         @localizer["Module"]
                     </th>
                     <th>
-                        @localizer["Key"]
-                    </th>
-                    <th>
-                        @localizer["Affected Columns"]
-                    </th>
-                    <th>
                         @localizer["Old Values"]
                     </th>
                     <th>
@@ -47,29 +41,23 @@
                         </td>
                         <td>
                             <a>
-                                <small class="badge badge-warning"><i class="far fa-clock"></i> @localizer["Universal"]</small> @user.DateTime.ToString("dd/MM/yyyy h:mm:ss tt")
+                                <small class="badge badge-warning"><i class="far fa-clock"></i> @localizer["Universal"]</small> @user.DateUtc.ToString("dd/MM/yyyy h:mm:ss tt")
                             </a>
                             <br>
                             <small>
 
                                 @{
-                                    DateTime runtimeKnowsThisIsUtc = DateTime.SpecifyKind(user.DateTime, DateTimeKind.Utc);
+                                    DateTime runtimeKnowsThisIsUtc = DateTime.SpecifyKind(user.DateUtc, DateTimeKind.Utc);
                                     DateTime localVersion = runtimeKnowsThisIsUtc.ToLocalTime();
                                 }
                                 <small class="badge badge-success"><i class="far fa-clock"></i> @localizer["Local"]</small> @localVersion.ToString("dd/MM/yyyy h:mm:ss tt")
                             </small>
                         </td>
                         <td>
-                            @user.Type
+                            @user.Action
                         </td>
                         <td>
                             @user.TableName
-                        </td>
-                        <td>
-                            @user.PrimaryKey
-                        </td>
-                        <td>
-                            @user.AffectedColumns
                         </td>
                         <td>
                             @user.OldValues

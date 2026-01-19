@@ -3,9 +3,8 @@
 @inject IHtmlLocalizer<ERP.Language.SharedResource> localizer
 <aside id="sideBar" class="main-sidebar sidebar-dark-primary">
     <a href="/" class="brand-link">
-        <img src="~/images/logo-transparent.png" id="brand-logo" alt="logo" class="brand-image img-circle"
-             style="opacity: .8">
-        <span class="brand-text font-weight-light" style="font-size:0.8em!important">@localizer["Factory"]</span>
+        <img src="~/images/logo.png" id="brand-logo" alt="logo" class="brand-image img-circle">
+        <span class="brand-text font-weight-light">@localizer["FB Developments"]</span>
     </a>
     <div class="sidebar">
         <nav class="mt-2">
@@ -59,14 +58,14 @@
                             <a is-active-route asp-area="Catalog" asp-controller="Product" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
                                 <p>@localizer["Product"]</p>
-                                @*<span class="right badge badge-danger">@localizer["New"]</span>*@
+                                <span class="right badge badge-danger">@localizer["New"]</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a is-active-route asp-area="Catalog" asp-controller="Brand" class="nav-link">
                                 <i class="far fa-circle nav-icon"></i>
                                 <p>@localizer["Brand"]</p>
-                                @*<span class="right badge badge-danger">@localizer["New"]</span>*@
+                                <span class="right badge badge-danger">@localizer["New"]</span>
                             </a>
                         </li>
                     </ul>

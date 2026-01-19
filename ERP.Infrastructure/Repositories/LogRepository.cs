@@ -1,60 +1,85 @@
-﻿using ERP.Application.DTOs;
+﻿using AutoMapper;
+using ERP.Application.DTOs;
 using ERP.Application.Interfaces.Repositories;
 using ERP.Application.Interfaces.Shared;
-using AspNetCoreHero.EntityFrameworkCore.AuditTrail.Models;
-using AutoMapper;
+using ERP.Domain.Entities.Common;
+using ERP.Infrastructure.DbContexts;
 using Microsoft.EntityFrameworkCore;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using ERP.Infrastructure.DbContexts;
 
 namespace ERP.Infrastructure.Repositories
 {
-    public class LogRepository : GenericRepository<Audit>, ILogRepository
+    public class LogRepository : GenericRepository<AuditLog>, ILogRepository
     {
         private readonly IMapper _mapper;
         private readonly IDateTimeService _dateTimeService;
         private readonly ApplicationDbContext _context;
 
-        public LogRepository(ApplicationDbContext context, IMapper mapper, IDateTimeService dateTimeService) : base(context)
+        public LogRepository(
+            ApplicationDbContext context,
+            IMapper mapper,
+            IDateTimeService dateTimeService)
+            : base(context)
         {
             _context = context;
             _mapper = mapper;
             _dateTimeService = dateTimeService;
         }
 
-        public async Task AddLogAsync(string action, string userId)
+        // YA NO se crea audit manualmente
+        // El interceptor se encarga
+        public Task AddLogAsync(string action, string userId)
         {
-            var audit = new Audit()
-            {
-                Type = action,
-                UserId = userId,
-                DateTime = _dateTimeService.NowUtc
-            };
-            await base.CreateAsync(audit);
+            // Obsoleto, se mantiene solo por compatibilidad
+            return Task.CompletedTask;
         }
 
         public async Task<List<AuditLogResponse>> GetAuditLogsAsync(string userId)
         {
-            var logs = await _context.Set<Audit>().Where(a => a.UserId == userId).OrderByDescending(a => a.Id).Take(250).ToListAsync();
-            var mappedLogs = _mapper.Map<List<AuditLogResponse>>(logs);
-            return mappedLogs;
-        }
-        public async Task<List<AuditLogResponse>> GetAllAuditLogsAsync(string tableName, string type, string oldValue, string newValue, string affectedColumn)
-        {
-            var logs = await _context.Set<Audit>().Where(a => a.TableName == tableName && a.Type == type && a.OldValues.Contains(oldValue) && a.NewValues.Contains(newValue) && a.AffectedColumns.Contains(affectedColumn)).OrderByDescending(a => a.Id).ToListAsync();
-            var mappedLogs = _mapper.Map<List<AuditLogResponse>>(logs);
-            return mappedLogs;
+            var logs = await _context.AuditLogs
+                .Where(a => a.UserId == userId)
+                .OrderByDescending(a => a.DateUtc)
+                .Take(250)
+                .AsNoTracking()
+                .ToListAsync();
+
+            return _mapper.Map<List<AuditLogResponse>>(logs);
         }
 
-    }
-
-    public class LogProfile : Profile
-    {
-        public LogProfile()
+        public async Task<List<AuditLogResponse>> GetAllAuditLogsAsync(
+            string tableName,
+            string action,
+            string oldValue,
+            string newValue,
+            string affectedColumn)
         {
-            CreateMap<AuditLogResponse, Audit>().ReverseMap();
+            var query = _context.AuditLogs.AsQueryable();
+
+            if (!string.IsNullOrEmpty(tableName))
+                query = query.Where(a => a.TableName == tableName);
+
+            if (!string.IsNullOrEmpty(action))
+                query = query.Where(a => a.Action == action);
+
+            if (!string.IsNullOrEmpty(oldValue))
+                query = query.Where(a => a.OldValues != null && a.OldValues.Contains(oldValue));
+
+            if (!string.IsNullOrEmpty(newValue))
+                query = query.Where(a => a.NewValues != null && a.NewValues.Contains(newValue));
+
+            if (!string.IsNullOrEmpty(affectedColumn))
+                query = query.Where(a =>
+                    (a.OldValues != null && a.OldValues.Contains(affectedColumn)) ||
+                    (a.NewValues != null && a.NewValues.Contains(affectedColumn)));
+
+            var logs = await query
+                .OrderByDescending(a => a.DateUtc)
+                .AsNoTracking()
+                .ToListAsync();
+
+            return _mapper.Map<List<AuditLogResponse>>(logs);
         }
     }
 }
